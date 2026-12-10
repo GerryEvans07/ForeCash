@@ -2,7 +2,7 @@
 
 Aplikasi web *early-warning* keuangan untuk mahasiswa: catat pengeluaran, **prediksi kapan saldo habis sebelum uang saku berikutnya datang**, dan biarkan orang tua ikut memantau.
 
-Dibangun dengan **Laravel 12**, Blade, Tailwind CSS 4 (Vite), dan MySQL atau SQLite.
+Dibangun dengan **Laravel 13**, Blade, Tailwind CSS 4 (Vite), dan MySQL atau SQLite.
 
 ## Fitur
 
@@ -25,7 +25,7 @@ Dibangun dengan **Laravel 12**, Blade, Tailwind CSS 4 (Vite), dan MySQL atau SQL
 
 ## Instalasi
 
-Kebutuhan: PHP 8.2+, Composer, Node.js 20+ (disarankan 22).
+Kebutuhan: PHP 8.3+, Composer, Node.js 20+ (disarankan 22).
 
 ```bash
 git clone https://github.com/AudreyImanuella/ForeCash.git
