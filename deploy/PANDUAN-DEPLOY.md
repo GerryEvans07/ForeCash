@@ -5,11 +5,12 @@ InfinityFree tidak punya SSH, Composer, atau `php artisan`. Karena itu semua dis
 ## A. Di panel InfinityFree (sekali saja)
 
 1. Daftar di infinityfree.com, lalu **Create Account** dan pilih subdomain gratis (misalnya `forecash.rf.gd`).
-2. Buka **Control Panel → MySQL Databases**, lalu buat database baru. Catat datanya; kata sandi database ada di halaman akun hosting:
+2. Buka pengaturan **PHP Version** di panel, lalu pilih **PHP 8.3**. Laravel 13 tidak bisa jalan di PHP 8.2.
+3. Buka **Control Panel → MySQL Databases**, lalu buat database baru. Catat datanya; kata sandi database ada di halaman akun hosting:
    - **MySQL Host Name** (misalnya `sqlXXX.infinityfree.com`);
    - **Database Name** (misalnya `if0_XXXX_forecash`);
    - **MySQL User Name** (misalnya `if0_XXXX`).
-3. Opsional: aktifkan SSL gratis di menu **SSL Certificates**, supaya bisa dibuka lewat `https://`.
+4. Opsional: aktifkan SSL gratis di menu **SSL Certificates**, supaya bisa dibuka lewat `https://`.
 
 ## B. Di laptop: buat paket
 
